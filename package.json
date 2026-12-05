@@ -1,0 +1,48 @@
+{
+  "name": "pattern-templates",
+  "version": "1.0.0",
+  "description": "Production-grade Design Patterns in TypeScript ported from Kotlin design-patterns repository",
+  "type": "module",
+  "scripts": {
+    "demo:abstractfactory": "tsx src/creational/abstractfactory/main.ts",
+    "demo:builder": "tsx src/creational/builder/main.ts",
+    "demo:builder-http": "tsx src/creational/builder_http/main.ts",
+    "demo:prototype:doc": "tsx src/creational/prototype/document/main.ts",
+    "demo:prototype:game": "tsx src/creational/prototype/game/game-runner.ts",
+    "demo:prototype:copy": "tsx src/creational/prototype/copy_type/shallow-example.ts",
+    "demo:singleton": "tsx src/creational/singleton/main.ts",
+    "demo:adapter:database": "tsx src/structural/adapter/with_database/main.ts",
+    "demo:adapter:email": "tsx src/structural/adapter/with_email/main.ts",
+    "demo:adapter:payment": "tsx src/structural/adapter/with_payment/main.ts",
+    "demo:bridge:develop": "tsx src/structural/bridge/develop/main.ts",
+    "demo:bridge:device": "tsx src/structural/bridge/device_example/main-runner.ts",
+    "demo:bridge:game": "tsx src/structural/bridge/game/main.ts",
+    "demo:composite": "tsx src/structural/composite/with_project/project.ts",
+    "demo:proxy": "tsx src/structural/proxy/bank-app.ts",
+    "demo:all": "npm run demo:abstractfactory && npm run demo:builder && npm run demo:builder-http && npm run demo:prototype:doc && npm run demo:prototype:game && npm run demo:prototype:copy && npm run demo:singleton && npm run demo:adapter:database && npm run demo:adapter:email && npm run demo:adapter:payment && npm run demo:bridge:develop && npm run demo:bridge:device && npm run demo:bridge:game && npm run demo:composite && npm run demo:proxy",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "keywords": [
+    "design-patterns",
+    "typescript",
+    "gang-of-four",
+    "creational-patterns",
+    "structural-patterns",
+    "abstract-factory",
+    "builder",
+    "prototype",
+    "singleton",
+    "adapter",
+    "bridge",
+    "composite",
+    "proxy"
+  ],
+  "author": "Shohnazar Abdusalomov",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.2"
+  }
+}
